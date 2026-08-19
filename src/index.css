@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-white: #FFFFFF;
+  --color-section-bg: #FAFAFA;
+  --color-light-bg: #F5F7FA;
+  --color-text-primary: #111111;
+  --color-text-secondary: #666666;
+  --color-accent-blue: #0F52BA;
+  --color-luxury-gold: #C8A45C;
+  --color-border-color: #ECECEC;
+  --color-hover-bg: #F9F9F9;
+  
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-heading: "Outfit", system-ui, sans-serif;
+  --font-button: "Outfit", system-ui, sans-serif;
+  
+  --shadow-luxury: 0 10px 50px -12px rgba(0, 0, 0, 0.05);
+  --shadow-luxury-hover: 0 20px 70px -10px rgba(15, 82, 186, 0.08);
+}
+
+/* Base and Global Styles */
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-text-primary);
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+  }
+}
+
+/* Custom Premium Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border-bottom: 1px solid rgba(236, 236, 236, 0.6);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F7FA;
+}
+::-webkit-scrollbar-thumb {
+  background: #ECECEC;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8A45C;
+}
+
+/* Lenis Custom Integration */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Text Shimmer Effect */
+.text-shimmer {
+  background: linear-gradient(to right, #111111 20%, #C8A45C 50%, #111111 80%);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 4s linear infinite;
+}
+
+/* Text Shimmer Light - for dark backgrounds */
+.text-shimmer-light {
+  background: linear-gradient(to right, #ffffff 20%, #C8A45C 50%, #ffffff 80%);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Animated Glow utilities */
+.hover-glow {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-glow:hover {
+  box-shadow: 0 0 30px rgba(200, 164, 92, 0.2);
+  border-color: rgba(200, 164, 92, 0.4);
+}

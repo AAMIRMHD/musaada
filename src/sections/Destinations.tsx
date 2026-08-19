@@ -299,40 +299,55 @@ const destinations: Destination[] = [
   },
   {
     id: 7,
-    title: 'Ajman',
-    location: 'Ajman UAE',
-    tag: 'Relaxing Coast',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900',
-    duration: '3 Nights 4 Days',
+    title: 'Oman',
+    location: 'Sultanate of Oman',
+    tag: 'Arabian Treasure',
+    image: 'https://images.unsplash.com/photo-1580674684081-7617fbf3d745?q=80&w=900',
+    duration: '6 Nights 7 Days',
     groupSize: 'Unlimited',
     tourType: 'Group',
     highlights: [
-      'Luxury beachfront resort stay',
-      'Ajman Fort & Museum historic tour',
-      'Mangrove kayaking at Al Zorah',
-      'Fresh catch dinner at Ajman Fish Souk',
-      'Traditional dhow building yard visit'
+      'Dolphin watching tour in Muscat Bay',
+      'Salalah Khareef misty mountains & waterfalls',
+      'Nizwa Fort & ancient souq exploration',
+      'Wadi Shab canyon trekking & natural pools',
+      'Khasab dhow cruise through Musandam fjords'
     ],
     itinerary: [
       {
         day: 1,
-        title: 'Arrive in Ajman',
-        description: 'Arrive and check in at a luxury beachfront resort. Spend the day unwinding by the pool or taking a relaxing walk along the peaceful white sandy beaches.'
+        title: 'Arrive in Muscat',
+        description: 'Land at Muscat International Airport and check into your hotel. In the afternoon, visit the iconic Sultan Qaboos Grand Mosque with its magnificent chandelier and Persian carpet. Evening stroll at Mutrah Corniche.'
       },
       {
         day: 2,
-        title: 'Fort Museum & Dhow Yard',
-        description: 'Explore the Ajman Museum housed in an 18th-century fort. Later, visit the dhow yard to witness the traditional craftsmanship of wooden cargo boats.'
+        title: 'Dolphin Watching & Muscat Bay',
+        description: 'Early morning boat trip into the Gulf of Oman for an unforgettable dolphin watching experience — pods of spinner and bottlenose dolphins leap alongside your boat. Afternoon visit to Mutrah Souq for silver jewellery, frankincense and Omani khanjar daggers.'
       },
       {
         day: 3,
-        title: 'Al Zorah Mangroves Kayaking',
-        description: 'Enjoy a guided kayak excursion through the Al Zorah Nature Reserve mangroves, spotting pink flamingos and diverse bird species. Have a fresh seafood dinner at the local fish souk.'
+        title: 'Nizwa Fort & Ancient Souq',
+        description: 'Drive to Nizwa, the ancient capital of Oman. Explore the magnificent 17th-century Nizwa Fort and its circular tower. Browse the traditional souq famous for silver craftwork, pottery, and livestock. Continue to Bahla Fort, a UNESCO World Heritage site.'
       },
       {
         day: 4,
+        title: 'Wadi Shab Canyon Trek',
+        description: 'Hike through the dramatic Wadi Shab gorge with its turquoise pools and cascading waterfalls hidden between towering limestone cliffs. Swim through a cave to reach a hidden waterfall inside the mountain — a truly magical experience.'
+      },
+      {
+        day: 5,
+        title: 'Khasab — Musandam Fjords',
+        description: 'Travel to Khasab, the gateway to Musandam. Board a traditional dhow cruise through Norway-of-Arabia fjords, with turquoise inlets, mountain villages, and swimming stops. Watch for dolphins along the coast and visit Telegraph Island. Evening at leisure in Khasab.'
+      },
+      {
+        day: 6,
+        title: 'Salalah — Mountains & Waterfalls',
+        description: "Fly to Salalah, Oman's southern gem. During the Khareef season the mountains turn lush green with mist and waterfalls. Visit Wadi Darbat, Ayn Athum waterfall, and the Frankincense Land museum. Relax at the white sand beaches of Al Mughsayl."
+      },
+      {
+        day: 7,
         title: 'Departure',
-        description: 'Enjoy a peaceful breakfast, checkout, and transfer back to the airport for your flight home.'
+        description: "Return to Muscat for your international flight home, carrying memories of Oman's timeless landscapes, warm hospitality, and ancient heritage."
       }
     ]
   },

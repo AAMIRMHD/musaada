@@ -7,6 +7,7 @@ import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import BookingModal from './components/BookingModal';
+import FlightTicketModal from './components/FlightTicketModal';
 
 // Homepage Sections
 import Hero from './sections/Hero';
@@ -26,6 +27,7 @@ import './App.css';
 
 export default function App() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
+  const [isFlightOpen, setIsFlightOpen] = useState(false);
   const [selectedPackage, setSelectedPackage] = useState('');
 
   // Initialize Lenis Smooth Scroll
@@ -71,7 +73,10 @@ export default function App() {
       {/* Website Sections */}
       <main>
         {/* 1. Hero Section */}
-        <Hero onBookClick={() => handleOpenBooking()} />
+        <Hero
+          onBookClick={() => handleOpenBooking()}
+          onBookFlight={() => setIsFlightOpen(true)}
+        />
 
         {/* 3. Featured Destinations */}
         <Destinations onBookClick={(pkgName) => handleOpenBooking(pkgName)} />
@@ -120,6 +125,15 @@ export default function App() {
             isOpen={isBookingOpen}
             onClose={handleCloseBooking}
             selectedPackage={selectedPackage}
+          />
+        )}
+      </AnimatePresence>
+
+      <AnimatePresence>
+        {isFlightOpen && (
+          <FlightTicketModal
+            isOpen={isFlightOpen}
+            onClose={() => setIsFlightOpen(false)}
           />
         )}
       </AnimatePresence>

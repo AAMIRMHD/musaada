@@ -16,7 +16,6 @@ export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: 
     email: '',
     phone: '',
     destination: selectedPackage || '',
-    date: '',
     guests: '1',
     notes: '',
   });
@@ -46,7 +45,6 @@ export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: 
       `📧 *Email:* ${formData.email}\n` +
       `📞 *Phone:* ${formData.phone}\n\n` +
       `✈️ *Destination / Package:* ${formData.destination}\n` +
-      `🗓️ *Departure Date:* ${formData.date || 'Not specified'}\n` +
       `👥 *Number of Guests:* ${formData.guests}\n\n` +
       (formData.notes
         ? `📝 *Special Requests:*\n${formData.notes}\n\n`
@@ -66,7 +64,6 @@ export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: 
         email: '',
         phone: '',
         destination: '',
-        date: '',
         guests: '1',
         notes: '',
       });
@@ -177,36 +174,21 @@ export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: 
               />
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-2">
-                <label className="font-heading text-[10px] tracking-wider uppercase text-[#111111] font-semibold">
-                  Departure Date
-                </label>
-                <input
-                  type="date"
-                  name="date"
-                  value={formData.date}
-                  onChange={handleChange}
-                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAFAFA] border border-[#ECECEC] text-sm focus:outline-none focus:border-[#C8A45C] focus:ring-1 focus:ring-[#C8A45C] transition-all duration-300 font-sans font-light text-[#666666]"
-                />
-              </div>
-
-              <div className="space-y-2">
-                <label className="font-heading text-[10px] tracking-wider uppercase text-[#111111] font-semibold">
-                  No. of Guests
-                </label>
-                <select
-                  name="guests"
-                  value={formData.guests}
-                  onChange={handleChange}
-                  className="w-full px-4 py-3.5 rounded-2xl bg-[#FAFAFA] border border-[#ECECEC] text-sm focus:outline-none focus:border-[#C8A45C] focus:ring-1 focus:ring-[#C8A45C] transition-all duration-300 font-sans font-light text-[#666666]"
-                >
-                  <option value="1">1 Guest</option>
-                  <option value="2">2 Guests</option>
-                  <option value="3-5">3 - 5 Guests</option>
-                  <option value="6+">6+ Guests (Group)</option>
-                </select>
-              </div>
+            <div className="space-y-2">
+              <label className="font-heading text-[10px] tracking-wider uppercase text-[#111111] font-semibold">
+                No. of Guests
+              </label>
+              <select
+                name="guests"
+                value={formData.guests}
+                onChange={handleChange}
+                className="w-full px-4 py-3.5 rounded-2xl bg-[#FAFAFA] border border-[#ECECEC] text-sm focus:outline-none focus:border-[#C8A45C] focus:ring-1 focus:ring-[#C8A45C] transition-all duration-300 font-sans font-light text-[#666666]"
+              >
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3-5">3 - 5 Guests</option>
+                <option value="6+">6+ Guests (Group)</option>
+              </select>
             </div>
 
             <div className="space-y-2">

@@ -27,7 +27,7 @@ interface DestinationModalProps {
   onBookClick: (destName: string) => void;
 }
 
-const WHATSAPP_NUMBER = '919876543210'; // Replace with actual WhatsApp number
+const WHATSAPP_NUMBER = '919061999444';
 
 export default function DestinationModal({ isOpen, onClose, destination, onBookClick }: DestinationModalProps) {
   if (!isOpen || !destination) return null;

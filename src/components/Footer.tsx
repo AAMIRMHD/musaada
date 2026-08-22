@@ -1,7 +1,7 @@
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import Logo from './ui/Logo';
 
-const WHATSAPP_NUMBER = '919876543210'; // Replace with actual number
+const WHATSAPP_NUMBER = '919061999444';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -94,7 +94,7 @@ export default function Footer() {
               <div className="flex items-center space-x-3">
                 <Phone className="w-4 h-4 text-[#C8A45C] flex-shrink-0" />
                 <div className="font-sans text-xs text-[#666666]">
-                  <div>+91 61 999 444</div>
+                  <div>+919061999444</div>
                   <div>0495 4050509</div>
                 </div>
               </div>

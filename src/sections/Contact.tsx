@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 
-const WHATSAPP_NUMBER = '919876543210'; // Replace with actual WhatsApp number
+const WHATSAPP_NUMBER = '919061999444';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -89,7 +89,7 @@ export default function Contact() {
                 <div className="w-8 h-8 rounded-full bg-[#FAFAFA] border border-[#ECECEC] flex items-center justify-center text-[#C8A45C]">
                   <Phone className="w-3.5 h-3.5" />
                 </div>
-                <span>+91 61 999 444 | 0495 4050509</span>
+                <span>+919061999444 | 0495 4050509</span>
               </div>
               <div className="flex items-center space-x-3.5">
                 <div className="w-8 h-8 rounded-full bg-[#FAFAFA] border border-[#ECECEC] flex items-center justify-center text-[#C8A45C]">
@@ -174,7 +174,7 @@ export default function Contact() {
                       required
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="e.g. +91 98765 43210"
+                      placeholder="e.g. +919061999444"
                       className="w-full px-5 py-3.5 rounded-2xl bg-white border border-[#ECECEC] text-sm focus:outline-none focus:border-[#C8A45C] focus:ring-1 focus:ring-[#C8A45C] transition-all duration-300 font-sans font-light placeholder:text-[#999999]"
                     />
                   </div>

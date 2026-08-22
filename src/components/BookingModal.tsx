@@ -8,7 +8,7 @@ interface BookingModalProps {
   selectedPackage?: string;
 }
 
-const WHATSAPP_NUMBER = '919876543210'; // Replace with actual WhatsApp number
+const WHATSAPP_NUMBER = '919061999444';
 
 export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: BookingModalProps) {
   const [formData, setFormData] = useState({
@@ -154,7 +154,7 @@ export default function BookingModal({ isOpen, onClose, selectedPackage = '' }: 
                 required
                 value={formData.phone}
                 onChange={handleChange}
-                placeholder="e.g. +91 98765 43210"
+                placeholder="e.g. +919061999444"
                 className="w-full px-5 py-3.5 rounded-2xl bg-[#FAFAFA] border border-[#ECECEC] text-sm focus:outline-none focus:border-[#C8A45C] focus:ring-1 focus:ring-[#C8A45C] transition-all duration-300 font-sans font-light placeholder:text-[#999999]"
               />
             </div>

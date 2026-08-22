@@ -7,7 +7,7 @@ interface FlightTicketModalProps {
   onClose: () => void;
 }
 
-const WHATSAPP_NUMBER = '919876543210';
+const WHATSAPP_NUMBER = '919061999444';
 
 const inputClass =
   'w-full bg-white/6 border border-white/12 hover:border-white/25 text-white/90 placeholder:text-white/30 rounded-xl px-4 py-3 text-sm font-sans focus:outline-none focus:border-[#C8A45C]/60 focus:bg-white/10 transition-all duration-200';
@@ -214,7 +214,7 @@ export default function FlightTicketModal({ isOpen, onClose }: FlightTicketModal
                 name="phone"
                 value={form.phone}
                 onChange={handleChange}
-                placeholder="+91 98765 43210"
+                placeholder="+919061999444"
                 className={inputClass}
               />
             </div>
